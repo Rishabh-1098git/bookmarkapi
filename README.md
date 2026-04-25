@@ -2,7 +2,6 @@
 
 A simple REST API to manage bookmarks — built in **pure Go** with no external frameworks.
 
-> Mini Project 1 of the SDE Transition Roadmap. Built to learn Go project structure, interfaces, mutex, middleware, and HTTP handlers from scratch.
 
 ---
 
@@ -156,11 +155,3 @@ Multiple goroutines can read simultaneously — only writes need exclusive acces
 
 ---
 
-## What's Next — PulseAPI
-
-Mini Project 2 builds on these concepts and adds:
-- PostgreSQL with raw `database/sql`
-- Background goroutine with `time.Ticker`
-- `context.WithTimeout` for HTTP pings
-- Docker + docker-compose
-- Graceful shutdown with `os.Signal`
